@@ -7,6 +7,7 @@ Sirve igual para fotmob-czech-1liga y fotmob-top5. La app de Streamlit lo usa
 para saber la posición de cada jugador.
 """
 import glob
+import json
 import os
 import re
 import time
@@ -64,13 +65,28 @@ def plantilla(tid, pos, rol):
             for v in o:
                 recorrer(v)
 
+    antes = len(pos) + len(rol)
     for url in (f"https://www.fotmob.com/api/data/teams?id={tid}",
                 f"https://www.fotmob.com/api/teams?id={tid}"):
         try:
             r = s.get(url, timeout=30)
+            print(f"  {r.status_code} {url}")
             if r.status_code == 200:
                 recorrer(r.json())
-                return True
+                if len(pos) + len(rol) > antes:
+                    return True
+        except Exception as e:
+            print(f"  {tid}: {e}")
+    # Plan B: el JSON incrustado en la página de la plantilla (igual que en los scripts de liga)
+    for url in (f"https://www.fotmob.com/teams/{tid}/squad/x", f"https://www.fotmob.com/teams/{tid}/overview/x"):
+        try:
+            r = s.get(url, timeout=30)
+            print(f"  {r.status_code} {url}")
+            m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', r.text, re.S)
+            if m:
+                recorrer(json.loads(m.group(1)))
+                if len(pos) + len(rol) > antes:
+                    return True
         except Exception as e:
             print(f"  {tid}: {e}")
     return False
@@ -87,10 +103,10 @@ def main():
     pos, rol = {}, {}
     fallos = 0
     for i, tid in enumerate(sorted(teams), 1):
+        print(f"[{i}/{len(teams)}] equipo {tid}")
         ok = plantilla(tid, pos, rol)
         fallos += not ok
-        if i % 10 == 0:
-            print(f"  {i}/{len(teams)}")
+        print(f"  -> {'ok' if ok else 'SIN DATOS'} (total jugadores: {len(set(pos) | set(rol))})")
         time.sleep(1)
 
     ids = sorted(set(pos) | set(rol))
