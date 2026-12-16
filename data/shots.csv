@@ -9,8 +9,8 @@ match_id,player_id,situation,shot_type,event,xg,own_goal,league,date
 5943685,,,,,,False,czech,2026-07-27
 5831124,,,,,,False,czech,2026-07-31
 5831120,,,,,,False,czech,2026-08-01
-5943686,,,,,,False,czech,2026-08-01
 5831119,,,,,,False,czech,2026-08-01
+5943686,,,,,,False,czech,2026-08-01
 5831121,,,,,,False,czech,2026-08-01
 5831122,,,,,,False,czech,2026-08-02
 5831117,,,,,,False,czech,2026-08-02
@@ -129,9 +129,15 @@ match_id,player_id,situation,shot_type,event,xg,own_goal,league,date
 5831199,,,,,,False,czech,2026-12-02
 5831238,,,,,,False,czech,2026-12-04
 5943701,,,,,,False,czech,2026-12-05
-5831243,,,,,,False,czech,2026-12-05
 5831239,,,,,,False,czech,2026-12-05
+5831243,,,,,,False,czech,2026-12-05
 5831244,,,,,,False,czech,2026-12-05
 5831237,,,,,,False,czech,2026-12-06
 5831241,,,,,,False,czech,2026-12-06
 5831240,,,,,,False,czech,2026-12-06
+5943702,,,,,,False,czech,2026-12-12
+5831248,,,,,,False,czech,2026-12-12
+5831245,,,,,,False,czech,2026-12-12
+5831249,,,,,,False,czech,2026-12-13
+5831250,,,,,,False,czech,2026-12-13
+5831251,,,,,,False,czech,2026-12-14
