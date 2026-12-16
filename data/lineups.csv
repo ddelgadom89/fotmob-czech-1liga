@@ -2991,3 +2991,135 @@ match_id,team_id,team,formation,player_id,player,position_id,minutes,league,date
 5831240,1712.0,Hradec Králové,3-4-2-1,279110.0,Mick van Buren,84.0,69.0,czech,2026-12-06
 5831240,1712.0,Hradec Králové,3-4-2-1,1435935.0,Tom Sloncík,86.0,85.0,czech,2026-12-06
 5831240,1712.0,Hradec Králové,3-4-2-1,928696.0,Tomás Čvančara,105.0,90.0,czech,2026-12-06
+5943702,106189.0,Artis Brno,4-2-3-1,1791922.0,Richard Kasík,11.0,90.0,czech,2026-12-12
+5943702,106189.0,Artis Brno,4-2-3-1,1709475.0,Neil Glossoa,32.0,90.0,czech,2026-12-12
+5943702,106189.0,Artis Brno,4-2-3-1,1020539.0,Dominik Plechatý,34.0,90.0,czech,2026-12-12
+5943702,106189.0,Artis Brno,4-2-3-1,1784261.0,Emmanuel Fully,36.0,90.0,czech,2026-12-12
+5943702,106189.0,Artis Brno,4-2-3-1,559289.0,Dominik Preisler,38.0,90.0,czech,2026-12-12
+5943702,106189.0,Artis Brno,4-2-3-1,1366347.0,Sebastian Bohác,64.0,90.0,czech,2026-12-12
+5943702,106189.0,Artis Brno,4-2-3-1,257541.0,Martin Pospísil,66.0,46.0,czech,2026-12-12
+5943702,106189.0,Artis Brno,4-2-3-1,687572.0,Alexis Alégué,83.0,83.0,czech,2026-12-12
+5943702,106189.0,Artis Brno,4-2-3-1,1403349.0,Albert Labík,85.0,83.0,czech,2026-12-12
+5943702,106189.0,Artis Brno,4-2-3-1,1123697.0,Papalélé,87.0,90.0,czech,2026-12-12
+5943702,106189.0,Artis Brno,4-2-3-1,1509846.0,El Hadji Ndiaye,115.0,71.0,czech,2026-12-12
+5943702,6362.0,Baník Ostrava,3-4-1-2,638091.0,Martin Jedlička,11.0,90.0,czech,2026-12-12
+5943702,6362.0,Baník Ostrava,3-4-1-2,201127.0,Michal Frydrych,33.0,90.0,czech,2026-12-12
+5943702,6362.0,Baník Ostrava,3-4-1-2,1355068.0,Raymond Nogha,35.0,90.0,czech,2026-12-12
+5943702,6362.0,Baník Ostrava,3-4-1-2,1724586.0,Jirí Mícek,37.0,90.0,czech,2026-12-12
+5943702,6362.0,Baník Ostrava,3-4-1-2,813779.0,Matús Kmeť,62.0,74.0,czech,2026-12-12
+5943702,6362.0,Baník Ostrava,3-4-1-2,1180672.0,Jirí Boula,64.0,90.0,czech,2026-12-12
+5943702,6362.0,Baník Ostrava,3-4-1-2,1520464.0,Artúr Musák,66.0,85.0,czech,2026-12-12
+5943702,6362.0,Baník Ostrava,3-4-1-2,1791349.0,Abdullahi Bewene,68.0,90.0,czech,2026-12-12
+5943702,6362.0,Baník Ostrava,3-4-1-2,952048.0,Michal Kohút,85.0,74.0,czech,2026-12-12
+5943702,6362.0,Baník Ostrava,3-4-1-2,1785605.0,Vít Škrkoň,104.0,56.0,czech,2026-12-12
+5943702,6362.0,Baník Ostrava,3-4-1-2,683344.0,Filip Kubala,106.0,85.0,czech,2026-12-12
+5831248,10180.0,Mladá Boleslav,4-2-3-1,557049.0,Vojtěch Vorel,11.0,90.0,czech,2026-12-12
+5831248,10180.0,Mladá Boleslav,4-2-3-1,1405564.0,Filip Matoušek,32.0,90.0,czech,2026-12-12
+5831248,10180.0,Mladá Boleslav,4-2-3-1,724948.0,Ondřej Karafiát,34.0,90.0,czech,2026-12-12
+5831248,10180.0,Mladá Boleslav,4-2-3-1,501363.0,Martin Králik,36.0,90.0,czech,2026-12-12
+5831248,10180.0,Mladá Boleslav,4-2-3-1,306535.0,Matěj Hybš,38.0,90.0,czech,2026-12-12
+5831248,10180.0,Mladá Boleslav,4-2-3-1,1236318.0,David Kozel,64.0,90.0,czech,2026-12-12
+5831248,10180.0,Mladá Boleslav,4-2-3-1,1763343.0,Jan Zíka,66.0,76.0,czech,2026-12-12
+5831248,10180.0,Mladá Boleslav,4-2-3-1,1344647.0,Solomon John,83.0,76.0,czech,2026-12-12
+5831248,10180.0,Mladá Boleslav,4-2-3-1,1218993.0,Daniel Langhamer,85.0,62.0,czech,2026-12-12
+5831248,10180.0,Mladá Boleslav,4-2-3-1,1395974.0,Martin Šubert,87.0,83.0,czech,2026-12-12
+5831248,10180.0,Mladá Boleslav,4-2-3-1,724955.0,Jirí Klíma,115.0,62.0,czech,2026-12-12
+5831248,2406.0,Pardubice,4-2-3-1,1100027.0,Vladimír Neuman,11.0,90.0,czech,2026-12-12
+5831248,2406.0,Pardubice,4-2-3-1,1791353.0,Tobias Boledovič,32.0,90.0,czech,2026-12-12
+5831248,2406.0,Pardubice,4-2-3-1,1342781.0,Denis Halinský,34.0,90.0,czech,2026-12-12
+5831248,2406.0,Pardubice,4-2-3-1,1280245.0,Dávid Krcík,36.0,90.0,czech,2026-12-12
+5831248,2406.0,Pardubice,4-2-3-1,1243503.0,Ryan Mahuta,38.0,90.0,czech,2026-12-12
+5831248,2406.0,Pardubice,4-2-3-1,740676.0,Michal Hlavatý,64.0,90.0,czech,2026-12-12
+5831248,2406.0,Pardubice,4-2-3-1,1180771.0,Samuel Šimek,66.0,57.0,czech,2026-12-12
+5831248,2406.0,Pardubice,4-2-3-1,1079839.0,Abdoullahi Tanko,83.0,86.0,czech,2026-12-12
+5831248,2406.0,Pardubice,4-2-3-1,957556.0,Giannis-Fivos Botos,85.0,90.0,czech,2026-12-12
+5831248,2406.0,Pardubice,4-2-3-1,924667.0,Václav Drchal,87.0,66.0,czech,2026-12-12
+5831248,2406.0,Pardubice,4-2-3-1,1509436.0,Kahuan Vinícius,115.0,57.0,czech,2026-12-12
+5831245,1712.0,Hradec Králové,3-4-2-1,1398355.0,Adam Zadražil,11.0,90.0,czech,2026-12-12
+5831245,1712.0,Hradec Králové,3-4-2-1,846315.0,František Čech,33.0,63.0,czech,2026-12-12
+5831245,1712.0,Hradec Králové,3-4-2-1,941552.0,Filip Cihák,35.0,90.0,czech,2026-12-12
+5831245,1712.0,Hradec Králové,3-4-2-1,1397849.0,Filip Mielke,37.0,90.0,czech,2026-12-12
+5831245,1712.0,Hradec Králové,3-4-2-1,1467030.0,David Ludvícek,62.0,46.0,czech,2026-12-12
+5831245,1712.0,Hradec Králové,3-4-2-1,690175.0,Jakub Kučera,64.0,90.0,czech,2026-12-12
+5831245,1712.0,Hradec Králové,3-4-2-1,955194.0,Matěj Valenta,66.0,69.0,czech,2026-12-12
+5831245,1712.0,Hradec Králové,3-4-2-1,1132554.0,Daniel Horák,68.0,90.0,czech,2026-12-12
+5831245,1712.0,Hradec Králové,3-4-2-1,279110.0,Mick van Buren,84.0,46.0,czech,2026-12-12
+5831245,1712.0,Hradec Králové,3-4-2-1,1435935.0,Tom Sloncík,86.0,90.0,czech,2026-12-12
+5831245,1712.0,Hradec Králové,3-4-2-1,928696.0,Tomás Čvančara,105.0,90.0,czech,2026-12-12
+5831245,1673.0,FC Zbrojovka Brno,3-4-2-1,1243531.0,Adam Hrdina,11.0,90.0,czech,2026-12-12
+5831245,1673.0,FC Zbrojovka Brno,3-4-2-1,1553487.0,Eric Hunál,33.0,90.0,czech,2026-12-12
+5831245,1673.0,FC Zbrojovka Brno,3-4-2-1,892382.0,Filip Vedral,35.0,90.0,czech,2026-12-12
+5831245,1673.0,FC Zbrojovka Brno,3-4-2-1,1509437.0,Kaka,37.0,90.0,czech,2026-12-12
+5831245,1673.0,FC Zbrojovka Brno,3-4-2-1,895234.0,Jakub Klíma,62.0,90.0,czech,2026-12-12
+5831245,1673.0,FC Zbrojovka Brno,3-4-2-1,741003.0,Patrik Čavoš,64.0,67.0,czech,2026-12-12
+5831245,1673.0,FC Zbrojovka Brno,3-4-2-1,1362335.0,Stepán Langer,66.0,76.0,czech,2026-12-12
+5831245,1673.0,FC Zbrojovka Brno,3-4-2-1,1098066.0,Amadou Dante,68.0,90.0,czech,2026-12-12
+5831245,1673.0,FC Zbrojovka Brno,3-4-2-1,1243587.0,Tadeás Vachoušek,84.0,67.0,czech,2026-12-12
+5831245,1673.0,FC Zbrojovka Brno,3-4-2-1,1413865.0,Lucky Ezeh,86.0,88.0,czech,2026-12-12
+5831245,1673.0,FC Zbrojovka Brno,3-4-2-1,1069063.0,Oliver Velich,105.0,76.0,czech,2026-12-12
+5831249,6461.0,Sigma Olomouc,3-4-3,1664964.0,Jan Koutný,11.0,90.0,czech,2026-12-13
+5831249,6461.0,Sigma Olomouc,3-4-3,1173383.0,Louis Lurvink,33.0,90.0,czech,2026-12-13
+5831249,6461.0,Sigma Olomouc,3-4-3,1068733.0,Matús Malý,35.0,76.0,czech,2026-12-13
+5831249,6461.0,Sigma Olomouc,3-4-3,887748.0,Jan Král,37.0,67.0,czech,2026-12-13
+5831249,6461.0,Sigma Olomouc,3-4-3,1133419.0,Abubakar Ghali,72.0,76.0,czech,2026-12-13
+5831249,6461.0,Sigma Olomouc,3-4-3,1508344.0,Marko Soldo,74.0,90.0,czech,2026-12-13
+5831249,6461.0,Sigma Olomouc,3-4-3,1069822.0,Michal Beran,76.0,56.0,czech,2026-12-13
+5831249,6461.0,Sigma Olomouc,3-4-3,1231591.0,Anton Ekeroth,78.0,90.0,czech,2026-12-13
+5831249,6461.0,Sigma Olomouc,3-4-3,1049754.0,Václav Sejk,103.0,90.0,czech,2026-12-13
+5831249,6461.0,Sigma Olomouc,3-4-3,1179695.0,Hilmir Mikaelsson,105.0,56.0,czech,2026-12-13
+5831249,6461.0,Sigma Olomouc,3-4-3,864067.0,Dominik Janošek,107.0,90.0,czech,2026-12-13
+5831249,2021.0,Slovácko,3-4-2-1,207538.0,Milan Heča,11.0,90.0,czech,2026-12-13
+5831249,2021.0,Slovácko,3-4-2-1,1684766.0,Šimon Sloncík,33.0,90.0,czech,2026-12-13
+5831249,2021.0,Slovácko,3-4-2-1,1235097.0,Jocelin Behiratche,35.0,90.0,czech,2026-12-13
+5831249,2021.0,Slovácko,3-4-2-1,1515119.0,Tomás Král,37.0,90.0,czech,2026-12-13
+5831249,2021.0,Slovácko,3-4-2-1,364773.0,Gigli Ndefe,62.0,90.0,czech,2026-12-13
+5831249,2021.0,Slovácko,3-4-2-1,617884.0,Daniel Tetour,64.0,59.0,czech,2026-12-13
+5831249,2021.0,Slovácko,3-4-2-1,294438.0,Michal Trávník,66.0,90.0,czech,2026-12-13
+5831249,2021.0,Slovácko,3-4-2-1,1072451.0,Patrik Blahút,68.0,90.0,czech,2026-12-13
+5831249,2021.0,Slovácko,3-4-2-1,450751.0,Marek Havlík,84.0,86.0,czech,2026-12-13
+5831249,2021.0,Slovácko,3-4-2-1,1420240.0,Lukáš Vorlický,86.0,46.0,czech,2026-12-13
+5831249,2021.0,Slovácko,3-4-2-1,277681.0,David Puskác,105.0,59.0,czech,2026-12-13
+5831250,7787.0,Slavia Prague,3-4-2-1,1085744.0,Jakub Markovič,11.0,90.0,czech,2026-12-13
+5831250,7787.0,Slavia Prague,3-4-2-1,306168.0,Tomás Holeš,33.0,90.0,czech,2026-12-13
+5831250,7787.0,Slavia Prague,3-4-2-1,1085401.0,David Zima,35.0,90.0,czech,2026-12-13
+5831250,7787.0,Slavia Prague,3-4-2-1,1405567.0,Mikulás Konečný,37.0,46.0,czech,2026-12-13
+5831250,7787.0,Slavia Prague,3-4-2-1,979540.0,Tomás Vlček,62.0,46.0,czech,2026-12-13
+5831250,7787.0,Slavia Prague,3-4-2-1,1395322.0,Wiktor Nowak,64.0,78.0,czech,2026-12-13
+5831250,7787.0,Slavia Prague,3-4-2-1,806551.0,Michal Sadílek,66.0,90.0,czech,2026-12-13
+5831250,7787.0,Slavia Prague,3-4-2-1,1247323.0,David Jurásek,68.0,90.0,czech,2026-12-13
+5831250,7787.0,Slavia Prague,3-4-2-1,1840847.0,Mubarak Suleiman,84.0,90.0,czech,2026-12-13
+5831250,7787.0,Slavia Prague,3-4-2-1,1782189.0,Oskar Kubiak,86.0,63.0,czech,2026-12-13
+5831250,7787.0,Slavia Prague,3-4-2-1,1327747.0,Emmanuel Ayaosi,105.0,81.0,czech,2026-12-13
+5831250,10245.0,Slovan Liberec,3-4-1-2,211545.0,Tomás Koubek,11.0,90.0,czech,2026-12-13
+5831250,10245.0,Slovan Liberec,3-4-1-2,464299.0,Lukás Hůlka,33.0,90.0,czech,2026-12-13
+5831250,10245.0,Slovan Liberec,3-4-1-2,1183514.0,Augustin Drakpe,35.0,90.0,czech,2026-12-13
+5831250,10245.0,Slovan Liberec,3-4-1-2,188109.0,Jan Bořil,37.0,89.0,czech,2026-12-13
+5831250,10245.0,Slovan Liberec,3-4-1-2,1247329.0,Petr Juliš,62.0,90.0,czech,2026-12-13
+5831250,10245.0,Slovan Liberec,3-4-1-2,350592.0,Lukás Masopust,64.0,90.0,czech,2026-12-13
+5831250,10245.0,Slovan Liberec,3-4-1-2,1717353.0,Fallou Faye,66.0,90.0,czech,2026-12-13
+5831250,10245.0,Slovan Liberec,3-4-1-2,1293353.0,Aziz Kayondo,68.0,81.0,czech,2026-12-13
+5831250,10245.0,Slovan Liberec,3-4-1-2,1478093.0,Alexandr Bužek,85.0,63.0,czech,2026-12-13
+5831250,10245.0,Slovan Liberec,3-4-1-2,1619616.0,Enej Marsetič,104.0,63.0,czech,2026-12-13
+5831250,10245.0,Slovan Liberec,3-4-1-2,1203923.0,Lukás Mašek,106.0,46.0,czech,2026-12-13
+5831251,4721.0,Teplice,4-2-3-1,892414.0,Matouš Trmal,11.0,90.0,czech,2026-12-14
+5831251,4721.0,Teplice,4-2-3-1,1280577.0,Josef Švanda,32.0,90.0,czech,2026-12-14
+5831251,4721.0,Teplice,4-2-3-1,1388271.0,Oskars Vientiess,34.0,90.0,czech,2026-12-14
+5831251,4721.0,Teplice,4-2-3-1,1180546.0,Dalibor Večerka,36.0,90.0,czech,2026-12-14
+5831251,4721.0,Teplice,4-2-3-1,1549462.0,Matej Riznič,38.0,90.0,czech,2026-12-14
+5831251,4721.0,Teplice,4-2-3-1,806438.0,Jan Fortelný,64.0,77.0,czech,2026-12-14
+5831251,4721.0,Teplice,4-2-3-1,988832.0,Michal Bílek,66.0,90.0,czech,2026-12-14
+5831251,4721.0,Teplice,4-2-3-1,1988578.0,Idris Hopi,83.0,70.0,czech,2026-12-14
+5831251,4721.0,Teplice,4-2-3-1,1213713.0,Matyás Kozák,85.0,70.0,czech,2026-12-14
+5831251,4721.0,Teplice,4-2-3-1,1020816.0,Matěj Radosta,87.0,90.0,czech,2026-12-14
+5831251,4721.0,Teplice,4-2-3-1,724949.0,Matěj Pulkrab,115.0,85.0,czech,2026-12-14
+5831251,10247.0,Sparta Prague,4-2-3-1,1089879.0,Krisztián Hegyi,11.0,90.0,czech,2026-12-14
+5831251,10247.0,Sparta Prague,4-2-3-1,212156.0,Pavel Kaderábek,32.0,62.0,czech,2026-12-14
+5831251,10247.0,Sparta Prague,4-2-3-1,949216.0,Loïc Mbe Soh,34.0,90.0,czech,2026-12-14
+5831251,10247.0,Sparta Prague,4-2-3-1,1250673.0,Tobias Guddal,36.0,90.0,czech,2026-12-14
+5831251,10247.0,Sparta Prague,4-2-3-1,1215062.0,Matěj Ryneš,38.0,62.0,czech,2026-12-14
+5831251,10247.0,Sparta Prague,4-2-3-1,849404.0,Sivert Heggheim Mannsverk,64.0,43.0,czech,2026-12-14
+5831251,10247.0,Sparta Prague,4-2-3-1,863359.0,Andy Irving,66.0,84.0,czech,2026-12-14
+5831251,10247.0,Sparta Prague,4-2-3-1,1348062.0,Ebrima Singhateh,83.0,62.0,czech,2026-12-14
+5831251,10247.0,Sparta Prague,4-2-3-1,1135655.0,Adam Karabec,85.0,90.0,czech,2026-12-14
+5831251,10247.0,Sparta Prague,4-2-3-1,1109100.0,John Mercado,87.0,90.0,czech,2026-12-14
+5831251,10247.0,Sparta Prague,4-2-3-1,737073.0,Jonatan Braut Brunes,115.0,90.0,czech,2026-12-14
